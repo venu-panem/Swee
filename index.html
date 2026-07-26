@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy Birthday Sweeeee ❤️</title>
@@ -23,7 +24,7 @@ font-family:Arial,sans-serif;
 background:linear-gradient(-45deg,#ff758c,#ff7eb3,#ff4d6d,#ffc2d1);
 background-size:400% 400%;
 animation:bg 12s ease infinite;
-color:white;
+color:rgb(197, 6, 67);
 text-align:center;
 }
 
@@ -37,6 +38,7 @@ text-align:center;
 z-index:10;
 padding:40px;
 background:rgba(255,255,255,.15);
+-webkit-backdrop-filter:blur(12px); 
 backdrop-filter:blur(12px);
 border-radius:20px;
 width:90%;
@@ -53,6 +55,9 @@ p{
 font-size:22px;
 line-height:1.7;
 }
+.mrgn{
+margin-top:20px;
+}
 
 button{
 margin-top:30px;
@@ -61,8 +66,8 @@ font-size:20px;
 border:none;
 border-radius:40px;
 cursor:pointer;
-background:white;
-color:#ff4081;
+background: #ff5e8a;
+color: white;
 transition:.3s;
 }
 
@@ -113,51 +118,48 @@ opacity:0;
 <body>
 
 <div class="container">
+    <div id="maincontent">
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+    Your browser does not support audio.
+</audio>
 
-<h1>🎂 Happy Birthday Swetha ❤️</h1>
+<h2>🎂 Happy Birthday Swetha ❤️</h2>
 
-<p>
+<p class="mrgn">
 May your life always be filled with happiness,
 beautiful memories,
 good health,
 success,
 and endless smiles.
 </p>
-
 <button onclick="showLetter()">
 🎁 Open My Surprise
 </button>
+</div>
+
+
 
 <div id="letter">
 
-<h2>💌 Dear Swetha</h2>
+<h2>Heyy Swethuu ❤️</h2>
 
-<p>
+<p class="mrgn">
+Happy Birthday, Buddy! ❤️
 
-You are one of the most wonderful people I've ever met.
+No matter the distance, my warm wishes are always with you.
 
-Your kindness,
-positivity,
-and smile always brighten the day.
+Thank you for being such a wonderful part of my life.
 
-Even though distance separates us,
-my warm wishes are always with you.
+May your days always be filled with love, laughter, happiness, and beautiful memories.
 
-May this birthday bring you
-everything you've dreamed of,
-countless happy memories,
-and endless reasons to smile.
-
-Thank you for being you.
-
-❤️ Happy Birthday ❤️
-
+Stay blessed and keep smiling. 💖
 </p>
 
-<h2 style="margin-top:20px;">
-With Warm Wishes,<br>
+<h3 class="mrgn">
+With Love,<br>
 Venu
-</h2>
+</h3>
 
 </div>
 
@@ -166,7 +168,12 @@ Venu
 <script>
 
 function showLetter(){
+document.getElementById("maincontent").style.display="none";
 document.getElementById("letter").style.display="block";
+const music = document.getElementById("bgMusic");
+
+    music.play();
+
 }
 
 const emojis=["❤️","💖","💕","💗","💘","💝"];
