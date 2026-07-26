@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sweeeee ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial,sans-serif;
+background:linear-gradient(-45deg,#ff758c,#ff7eb3,#ff4d6d,#ffc2d1);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+color:white;
+text-align:center;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.container{
+z-index:10;
+padding:40px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(12px);
+border-radius:20px;
+width:90%;
+max-width:700px;
+box-shadow:0 0 30px rgba(0,0,0,.2);
+}
+
+h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+p{
+font-size:22px;
+line-height:1.7;
+}
+
+button{
+margin-top:30px;
+padding:16px 40px;
+font-size:20px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+background:white;
+color:#ff4081;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#letter{
+display:none;
+margin-top:30px;
+font-size:22px;
+animation:fade 2s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.heart{
+position:fixed;
+top:-20px;
+pointer-events:none;
+animation:fall linear forwards;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-10vh) rotate(0deg);
+opacity:1;
+}
+100%{
+transform:translateY(110vh) rotate(360deg);
+opacity:0;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎂 Happy Birthday Swetha ❤️</h1>
+
+<p>
+May your life always be filled with happiness,
+beautiful memories,
+good health,
+success,
+and endless smiles.
+</p>
+
+<button onclick="showLetter()">
+🎁 Open My Surprise
+</button>
+
+<div id="letter">
+
+<h2>💌 Dear Swetha</h2>
+
+<p>
+
+You are one of the most wonderful people I've ever met.
+
+Your kindness,
+positivity,
+and smile always brighten the day.
+
+Even though distance separates us,
+my warm wishes are always with you.
+
+May this birthday bring you
+everything you've dreamed of,
+countless happy memories,
+and endless reasons to smile.
+
+Thank you for being you.
+
+❤️ Happy Birthday ❤️
+
+</p>
+
+<h2 style="margin-top:20px;">
+With Warm Wishes,<br>
+Venu
+</h2>
+
+</div>
+
+</div>
+
+<script>
+
+function showLetter(){
+document.getElementById("letter").style.display="block";
+}
+
+const emojis=["❤️","💖","💕","💗","💘","💝"];
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(18+Math.random()*28)+"px";
+
+heart.style.animationDuration=(3+Math.random()*5)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+}
+
+setInterval(createHeart,180);
+
+</script>
+
+</body>
+</html>
